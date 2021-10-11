@@ -20,7 +20,7 @@
 
 - **For automated tests you need**:  
 &nbsp;1. Download your browser driver [Chrome](https://chromedriver.chromium.org/downloads) or [Firefox](https://github.com/mozilla/geckodriver)  
-&nbsp;1. make sure that your terminal its in the `automated_tests folder`  
+&nbsp;2. make sure that your terminal its in the `automated_tests folder`  
 &nbsp;2. run `make`  
 &nbsp;3. activate the new virtual environment running `source .venv/bin/activate`  
 &nbsp;4. then run `make tests`  
